@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="ecom.css">
+</head>
+
+<body>
+    <nav>
+        <h2>ShopNest</h2>
+        <p>🛒Cart: <span id="cartCount">0</span></p>
+    </nav>
+
+    <main>
+        <h2 id="heading">Explore Products</h2>
+        <input id="searchbox" type="text" placeholder="Search products...">
+        <div id="categorie">
+            <button id="allbtn">All</button>
+            <button id="electronicsbtn">Electronics</button>
+            <button id="clothingbtn">Clothing</button>
+            <button id="footwearbtn">Footwear</button>
+            <button id="booksbtn">Books</button>
+        </div>
+
+        <div id="carts"></div>
+
+        <section id="cart">
+            <h3>Shopping Cart</h3>
+            <div id="cartItems"></div>
+            <p>Total: ₹<span id="cartTotal">0</span></p>
+        </section>
+    </main>
+
+    <script src="ecom.js"></script>
+</body>
+</html>
