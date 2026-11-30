@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>ShopNest</h2>
+
+        <div class="cart-count">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+    </header>
+    <main>
+        <h3>Explore Products</h3>
+        <input type="text" id="search-input" placeholder="search products....">
+        <div class="category-buttons">
+            <button class="active" data-category="All">All</button>
+            
+            <button data-category="Electronics">Electronics</button>
+            <button data-category="Clothing">Clothing</button>
+            <button data-category="Footwear">Footwear</button>
+            <button data-category="Books">Books</button>
+        </div>
+        <div id="product-list" class="product-grid"></div>
+        <section class="shopping-cart">
+
+            <h3>Shopping Cart</h3>
+
+            <div id="cart-items">
+
+            </div>
+
+            <h4>
+                Total: ₹<span id="cart-total">0</span>
+            </h4>
+
+        </section>
+    </main>
+
+    
+
+
+
+
+
+
+
+
+    <script src="shop.js"></script>
+</body>
+</html>
