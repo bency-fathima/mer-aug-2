@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online Shopping</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+    <nav class="navbar">
+        <h2>ShopNest</h2>
+        <div class="cart-count">
+            🛒 Cart: <span id="cartCount">0</span>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- Products Section -->
+        <h3>Explore Products</h3>
+
+        <!-- Search -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+        >
+
+        <!-- Category Buttons -->
+        <div class="categories">
+            <button class="category-btn active" data-category="All">All</button>
+            <button class="category-btn" data-category="Electronics">Electronics</button>
+            <button class="category-btn" data-category="Clothing">Clothing</button>
+            <button class="category-btn" data-category="Footwear">Footwear</button>
+            <button class="category-btn" data-category="Books">Books</button>
+        </div>
+
+        <!-- Product Cards -->
+        <div id="productContainer" class="product-grid"></div>
+
+        <!-- Shopping Cart -->
+        <section class="cart-section">
+
+            <h3>Shopping Cart</h3>
+
+            <div id="cartItems"></div>
+
+            <h4>Total: <span id="totalPrice">₹0</span></h4>
+
+        </section>
+
+    </main>
+
+    <script src="purchase.js"></script>   
+</body>
+</html>
