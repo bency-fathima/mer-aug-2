@@ -109,7 +109,7 @@ let products = [
     }
 ]
 
-let productCarts = document.getElementById("carts");
+let productcards = document.getElementById("cards");
 let searchBox = document.getElementById("searchbox")
 
 let allbtn = document.getElementById("allbtn")
@@ -125,10 +125,10 @@ let cartTotal = document.getElementById("cartTotal")
 let cartArray = [];
 
 function displayProduct(productList) {
-    productCarts.innerHTML = "";
+    productcards.innerHTML = "";
 
     productList.forEach(product => {
-        productCarts.innerHTML += `
+        productcards.innerHTML += `
         <div class="product-card">
             <img src="${product.imageUrl}">
             <h2>${product.name}</h2>
@@ -178,7 +178,7 @@ booksbtn.addEventListener("click", function () {
 })
 
 // Add to Cart
-productCarts.addEventListener("click", function (e) {
+productcards.addEventListener("click", function (e) {
     if (e.target.tagName === "BUTTON") {
         let productId = Number(e.target.dataset.id);
         let selectedProduct = products.find(product => product.id === productId)
