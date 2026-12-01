@@ -5,20 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ShopNest</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shop.css">
 </head>
 
 <body>
     <header>
         <h2>ShopNest</h2>
         <div id="cart-count">🛒 Cart: 0</div>
-
     </header>
     <main>
         <section>
             <div class="explore">
                 <h4>Explore Products</h4>
-                <input id="search" type="text" placeholder="search products" aria-label="search products">
+                <input id="search" type="text" placeholder="Search products" aria-label="Search products">
             </div>
             <div class="filters" id="filters">
                 <button class="filter-btn" data-content="All">All</button>
@@ -27,161 +26,7 @@
                 <button class="filter-btn" data-content="Footwear">Footwear</button>
                 <button class="filter-btn" data-content="Books">Books</button>
             </div>
-
-            <div class="product-grid" id="product-grid">
-
-                <!-- Electronics -->
-                <article class="product-card">
-                    <div class="product-image">Headphones</div>
-                    <h3>Wireless Headphones</h3>
-                    <p class="category">Category: Electronics</p>
-                    <p class="rating">⭐ 4.5</p>
-                    <p class="price">
-                        <span class="current-price">₹1499</span>
-                        <span class="old-price">₹1999</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(1)">Add to Cart</button>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">Smart Watch</div>
-                    <h3>Smart Watch</h3>
-                    <p class="category">Category: Electronics</p>
-                    <p class="rating">⭐ 4.3</p>
-                    <p class="price">
-                        <span class="current-price">₹2499</span>
-                        <span class="old-price">₹2999</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(2)">Add to Cart</button>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">Speaker</div>
-                    <h3>Bluetooth Speaker</h3>
-                    <p class="category">Category: Electronics</p>
-                    <p class="rating">⭐ 4.2</p>
-                    <p class="price">
-                        <span class="current-price">₹999</span>
-                        <span class="old-price">₹1499</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(3)">Add to Cart</button>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">Mouse</div>
-                    <h3>Gaming Mouse</h3>
-                    <p class="category">Category: Electronics</p>
-                    <p class="rating">⭐ 4.4</p>
-                    <p class="price">
-                        <span class="current-price">₹799</span>
-                        <span class="old-price">₹1199</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(4)">Add to Cart</button>
-                </article>
-
-                <!-- Clothing -->
-
-                <article class="product-card">
-                    <div class="product-image">T-Shirt</div>
-                    <h3>Men's T-Shirt</h3>
-                    <p class="category">Category: Clothing</p>
-                    <p class="rating">⭐ 4.1</p>
-                    <p class="price">
-                        <span class="current-price">₹499</span>
-                        <span class="old-price">₹799</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(5)">Add to Cart</button>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">Kurti</div>
-                    <h3>Women's Kurti</h3>
-                    <p class="category">Category: Clothing</p>
-                    <p class="rating">⭐ 4.0</p>
-                    <p class="price">
-                        <span class="current-price">₹899</span>
-                        <span class="old-price">₹1299</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(6)">Add to Cart</button>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">Jeans</div>
-                    <h3>Denim Jeans</h3>
-                    <p class="category">Category: Clothing</p>
-                    <p class="rating">⭐ 4.3</p>
-                    <p class="price">
-                        <span class="current-price">₹1199</span>
-                        <span class="old-price">₹1599</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(7)">Add to Cart</button>
-                </article>
-
-                <!-- Footwear -->
-
-                <article class="product-card">
-                    <div class="product-image">Shoes</div>
-                    <h3>Running Shoes</h3>
-                    <p class="category">Category: Footwear</p>
-                    <p class="rating">⭐ 4.6</p>
-                    <p class="price">
-                        <span class="current-price">₹1799</span>
-                        <span class="old-price">₹2299</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(8)">Add to Cart</button>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">Sneakers</div>
-                    <h3>Casual Sneakers</h3>
-                    <p class="category">Category: Footwear</p>
-                    <p class="rating">⭐ 4.2</p>
-                    <p class="price">
-                        <span class="current-price">₹1290</span>
-                        <span class="old-price">₹1799</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(9)">Add to Cart</button>
-                </article>
-
-                <!-- Books -->
-
-                <article class="product-card">
-                    <div class="product-image">JavaScript Book</div>
-                    <h3>JavaScript Guide</h3>
-                    <p class="category">Category: Books</p>
-                    <p class="rating">⭐ 4.8</p>
-                    <p class="price">
-                        <span class="current-price">₹599</span>
-                        <span class="old-price">₹799</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(10)">Add to Cart</button>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">React Book</div>
-                    <h3>React Handbook</h3>
-                    <p class="category">Category: Books</p>
-                    <p class="rating">⭐ 4.7</p>
-                    <p class="price">
-                        <span class="current-price">₹699</span>
-                        <span class="old-price">₹899</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(11)">Add to Cart</button>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">Node Book</div>
-                    <h3>Node.js Mastery</h3>
-                    <p class="category">Category: Books</p>
-                    <p class="rating">⭐ 4.6</p>
-                    <p class="price">
-                        <span class="current-price">₹799</span>
-                        <span class="old-price">₹999</span>
-                    </p>
-                    <button class="add-btn" onclick="addToCart(12)">Add to Cart</button>
-                </article>
-
-            </div>
+            <div class="cards" id="cards"></div>
         </section>
         <section class="cart-section">
             <h2>Shopping Cart</h2>
