@@ -1,3 +1,5 @@
+
+// Products Array of Objects
 const products = [
     {
         "id": 1,
@@ -108,12 +110,18 @@ const products = [
         "imageUrl": "https://placehold.co/300x200?text=Node+Book"
     }
 ]
+
+// Variables
 let cart = [];
 let selectedCategory = "All";
+
+// Variables
 const productGrid = document.getElementById("cards");
 const searchInput = document.getElementById("search");
 const cartItems = document.getElementById("cart-items");
 const filterButtons = document.querySelectorAll(".filter-btn");
+
+// display products
 function displayProducts() {
     const searchText = searchInput.value.toLowerCase();
     const filteredProducts = products.filter(product => {
@@ -121,6 +129,7 @@ function displayProducts() {
         const matchesCategory = selectedCategory === "All" || product.category === selectedCategory;
         return matchesSearch && matchesCategory;
     });
+    
     productGrid.innerHTML = "";
     filteredProducts.forEach(product => {
         productGrid.innerHTML += `
@@ -134,6 +143,8 @@ function displayProducts() {
 </div>`;
     });
 }
+
+ //Category Filter Buttons
 filterButtons.forEach(button => {
     button.addEventListener("click", function () {
         selectedCategory = this.dataset.content;
@@ -142,9 +153,12 @@ filterButtons.forEach(button => {
         displayProducts();
     });
 });
+
+// Search Products
 searchInput.addEventListener("input", function () {
     displayProducts();
 });
+
 function addToCart(productId) {
     const existingItem = cart.find(item => item.id === productId);
     if (existingItem) {
@@ -155,6 +169,8 @@ function addToCart(productId) {
     }
     displayCart();
 }
+
+// Increase or Decrease Quantity
 function changeQuantity(productId, amount) {
     const item = cart.find(item => item.id === productId);
     if (!item) return;
@@ -164,14 +180,22 @@ function changeQuantity(productId, amount) {
     }
     displayCart();
 }
+
+// Remove Product from Cart
 function removeFromCart(productId) {
     cart = cart.filter(item => item.id !== productId);
     displayCart();
 }
+
+// Display Shopping Cart
 function displayCart() {
     const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
     const totalPrice = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+   
+   // Update Cart Count
     document.getElementById("cart-count").textContent = `🛒 Cart: ${totalItems}`;
+        
+    // Empty Cart Message
     if (cart.length === 0) {
         cartItems.innerHTML = '<p class="empty">Your cart is empty.</p>';
     } else {
@@ -193,8 +217,12 @@ function displayCart() {
             cartItems.appendChild(row);
         });
     }
+
+       // Update Total Price
     document.getElementById("cart-total").textContent = `₹${totalPrice}`;
 }
+
+// Initial Display
 filterButtons[0].classList.add("active");
 displayProducts();
 displayCart();
